@@ -1,0 +1,29 @@
+
+# Android/IntelliJ
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_*
+*.log
+*.hprof
+*.keystore
+*.jks
+*.swp
+*.lock
+*.tmp
+*.orig
+*.bak
+*.class
+# VS Code
+.vscode/
+# Mac
+*.DS_Store
+# Windows
+Thumbs.db
